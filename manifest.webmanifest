@@ -1,0 +1,11 @@
+{
+  "name": "墨影閣 — 水墨卡牌傳",
+  "short_name": "墨影閣",
+  "description": "五名角色的 roguelike 水墨卡牌遊戲",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ede7d5",
+  "theme_color": "#171717",
+  "orientation": "any",
+  "icons": []
+}
