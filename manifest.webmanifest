@@ -3,9 +3,17 @@
   "short_name": "墨影閣",
   "description": "五名角色的 roguelike 水墨卡牌遊戲",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ede7d5",
   "theme_color": "#171717",
   "orientation": "any",
-  "icons": []
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
