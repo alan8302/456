@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#ede7d5"/>
+  <path d="M256 62c-62 35-96 82-96 141 0 64 41 108 96 126 55-18 96-62 96-126 0-59-34-106-96-141z" fill="#171717"/>
+  <path d="M256 384c-87 0-151-37-151-88 0-21 13-40 35-55-8 54 42 89 116 89s124-35 116-89c22 15 35 34 35 55 0 51-64 88-151 88z" fill="#171717" opacity=".82"/>
+  <circle cx="256" cy="196" r="58" fill="#ede7d5"/>
+  <text x="256" y="230" text-anchor="middle" font-size="92" font-family="serif" fill="#171717">墨</text>
+</svg>
