@@ -26,7 +26,7 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@56afc3230af6f34403bd1b4c9e07fbc77b6ec40a # v3.0.1
+        uses: actions/upload-pages-artifact@8ac4506dbf1e9a67a705a7584fbc72c45f1b3cef # v3.0.1
         with:
           path: "."
       - name: Deploy to GitHub Pages
