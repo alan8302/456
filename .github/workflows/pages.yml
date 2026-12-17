@@ -22,13 +22,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        uses: actions/checkout@11d5960b084470fdac38c1a3f080c2ee34573143 # v4.4.0
       - name: Setup Pages
-        uses: actions/configure-pages@9a8dcb224c2c019b7465c0b6cd7506fbcb530e4a # v5.0.0
+        uses: actions/configure-pages@2eeccc2f6bf1c034a6bdf0b334b6a11a9de5609a # v5.0.0
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@56afc3230af6f34403bd1b4c9e07fbc77b6ec40a # v3.0.1
+        uses: actions/upload-pages-artifact@8ac4506dbf1e9a67a705a7584fbc72c45f1b3cef # v3.0.1
         with:
           path: "."
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+        uses: actions/deploy-pages@ace9fc3b2293e75c67e69114056b282d8c1f39bc # v4.0.5
